@@ -5,16 +5,16 @@
    **Roll Number:** 26CSU322
 
 2. **Name:** Tanishk vasisth 
-   **Roll Number:** 26CSU310
+   **Roll Number:** 26CSU301
 
 3. **Name:** Raghav Singla 
-   **Roll Number:** 26CSU
+   **Roll Number:** 26CSU310
 
-4. **Name:** Ananya 
-   **Roll Number:** 26CSU
+4. **Name:** Ananya Yadav
+   **Roll Number:** 26CSU308
 
 5. **Name:** Vaishnavi  
-   **Roll Number:** 26CSU
+   **Roll Number:** 26CSU305
 
 # Tic-Tac-Toe Game in C
 
