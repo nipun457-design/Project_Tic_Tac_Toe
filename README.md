@@ -4,7 +4,7 @@
 1. **Name:** Nipun  
    **Roll Number:** 26CSU322
 
-2. **Name:** Tanishk vasisth 
+2. **Name:** Tanishk Vasisth 
    **Roll Number:** 26CSU301
 
 3. **Name:** Raghav Singla 
